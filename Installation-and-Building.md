@@ -20,3 +20,9 @@ I'd suggest installing [MariaDB](https://mariadb.org) for the database, but hone
 - [CORS](github.com/gin-contrib/cors)
 - [UUID](github.com/google/uuid)
 - [Dotenv](github.com/joho/godotenv)
+
+There's also [air](https://github.com/cosmtrek/air) to startup the live reloading.
+
+## Docker
+
+I always encourage the use of containerizing projects and it definitely simplifies anyone trying to duplicate or modify my work.
