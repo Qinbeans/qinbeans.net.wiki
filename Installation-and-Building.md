@@ -4,8 +4,8 @@
 
 All you really need to do is install the bun and Node.JS runtime.
 
-[bun](https://bun.sh)
-[Node.JS](https://nodejs.org/en/)
+- [bun](https://bun.sh)
+- [Node.JS](https://nodejs.org/en/)
 
 After installing bun, just run ```bun install``` then ```bun run dev```.
 
