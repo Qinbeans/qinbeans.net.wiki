@@ -2,9 +2,10 @@
 
 ## Frontend
 
-All you really need to do is install the bun runtime, but NodeJS also works, albeit I can't guarantee any useful help on my end if you choose NodeJS.
+All you really need to do is install the bun and Node.JS runtime.
 
 [bun](https://bun.sh)
+[Node.JS](https://nodejs.org/en/)
 
 After installing bun, just run ```bun install``` then ```bun run dev```.
 
