@@ -2,9 +2,9 @@
 
 ## Frontend
 
-### Bun
+### Bun/Node.JS
 
-I chose [bun](https://bun.sh) as my runtime because it's fast and has some compatibility with NodeJS.  I was sold when I heard it had better speed and built-in testing similar to Jest.
+I chose [bun](https://bun.sh) as my runtime because it's fast and has some compatibility with NodeJS.  I was sold when I heard it had better speed and built-in testing similar to Jest.  Sadly, Vite which I am use to, doesn't support Bun, so there are Node.JS remnants.
 
 ### Svelte
 
@@ -15,6 +15,10 @@ As time had gone by, I learned it was much simpler to use than Vue in a couple o
 ### Vite
 
 I'm honestly use to Vite and Sveltekit seemed to be based off Vite, so I didn't think too much about alternatives.
+
+### Chakra UI Svelte
+
+I'm not very good at designing a frontend, so I thought integrating a tool for designing a UI was better.  Unfortunately I need to modify [Chakra UI Svelte](https://github.com/elcharitas/chakra-ui-svelte) since it's somewhat not useable.
 
 ## Backend
 
