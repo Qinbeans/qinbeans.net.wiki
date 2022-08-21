@@ -5,7 +5,7 @@
 ### Bun/Node.JS/Deno
 
 #### Depricated
-I chose [bun](https://bun.sh) as my runtime because it's fast and has some compatibility with NodeJS.  I was sold when I heard it had better speed and built-in testing similar to Jest.  Sadly, Vite which I am use to, doesn't support Bun, so there are Node.JS remnants.
+- I chose [bun](https://bun.sh) as my runtime because it's fast and has some compatibility with NodeJS.  I was sold when I heard it had better speed and built-in testing similar to Jest.  Sadly, Vite which I am use to, doesn't support Bun, so there are Node.JS remnants.
 
 Deno is the chosen runtime, but I opted to continue using Bun's testing suite.  At some point I'll migrate to Jest.
 
