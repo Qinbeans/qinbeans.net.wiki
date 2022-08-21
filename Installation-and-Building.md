@@ -6,8 +6,21 @@ All you really need to do is install the bun and Node.JS runtime.
 
 - [bun](https://bun.sh)
 - [Node.JS](https://nodejs.org/en/)
+- [Deno](https://deno.land/)
 
-After installing bun, just run ```bun install``` then ```bun run dev```.
+Package managers use pretty much the same commands for installing and running.  So after installing these tools and copying the repo, just install and follow the instructions from these links:
+- [Astro](https://docs.astro.build/en/getting-started/)
+- [Astro + Deno](https://docs.astro.build/en/guides/integrations-guide/deno/)
+
+### TLDR
+
+#### Dev
+
+`npm install` -> `npm run dev` or `npm run build` or `npm run check`
+
+#### Deploy
+
+`deno run --allow-net --allow-read --allow-env ./dist/server/entry.mjs`
 
 ## Backend
 
